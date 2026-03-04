@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>Label</key>
+    <string>enclave-agent</string>
+
+    <key>ProgramArguments</key>
+    <array>
+      <string>/path/to/enclave-agent</string>
+    </array>
+
+    <key>Sockets</key>
+    <dict>
+      <key>Listeners</key>
+      <dict>
+        <key>SockPathName</key>
+        <string>/Users/YOUR_USER_NAME_HERE/.ssh/enclave-agent.sock</string>
+        <key>SockPathMode</key>
+        <integer>384</integer>        <!-- 0600 -->
+      </dict>
+    </dict>
+
+    <key>RunAtLoad</key>
+    <true/>
+  </dict>
+</plist>
